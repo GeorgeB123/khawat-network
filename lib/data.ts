@@ -1,4 +1,4 @@
-import { Business, Deal } from './types';
+import { Business, Deal, Event } from './types';
 
 export const businesses: Business[] = [
   {
@@ -11,6 +11,9 @@ export const businesses: Business[] = [
     location: 'Auckland CBD',
     services: ['Facials', 'Skin Consultations', 'Natural Peels', 'LED Therapy'],
     contactEmail: 'hello@glowstudio.co.nz',
+    contactPhone: '09 123 4567',
+    website: 'https://glowstudio.co.nz',
+    instagram: '@glowstudio.nz',
   },
   {
     id: 'numera-accounting',
@@ -22,6 +25,8 @@ export const businesses: Business[] = [
     location: 'Wellington',
     services: ['Tax Returns', 'Bookkeeping', 'Business Advisory', 'GST Filing'],
     contactEmail: 'priya@numera.co.nz',
+    contactPhone: '04 555 1234',
+    website: 'https://numera.co.nz',
   },
   {
     id: 'saffron-kitchen',
@@ -33,6 +38,8 @@ export const businesses: Business[] = [
     location: 'Auckland',
     services: ['Event Catering', 'Meal Prep', 'Cooking Classes', 'Private Dining'],
     contactEmail: 'catering@saffronkitchen.co.nz',
+    contactPhone: '021 987 6543',
+    instagram: '@saffronkitchen.nz',
   },
   {
     id: 'pixel-perfect',
@@ -44,6 +51,9 @@ export const businesses: Business[] = [
     location: 'Christchurch',
     services: ['Logo Design', 'Brand Identity', 'Web Design', 'Social Media Graphics'],
     contactEmail: 'hello@pixelperfect.co.nz',
+    contactPhone: '03 321 9876',
+    website: 'https://pixelperfect.co.nz',
+    instagram: '@pixelperfect.design',
   },
   {
     id: 'vitality-fitness',
@@ -55,6 +65,9 @@ export const businesses: Business[] = [
     location: 'Hamilton',
     services: ['Personal Training', 'Group Classes', 'Nutrition Coaching', 'Online Programs'],
     contactEmail: 'train@vitalityfitness.co.nz',
+    contactPhone: '07 838 1234',
+    website: 'https://vitalityfitness.co.nz',
+    instagram: '@vitalityfitness.nz',
   },
   {
     id: 'serene-wellness',
@@ -66,6 +79,8 @@ export const businesses: Business[] = [
     location: 'Auckland',
     services: ['Wellness Coaching', 'Meditation Sessions', 'Ayurvedic Consultations', 'Retreats'],
     contactEmail: 'namaste@serenewellness.co.nz',
+    contactPhone: '021 555 7890',
+    instagram: '@serenewellness.nz',
   },
   {
     id: 'lawbridge',
@@ -77,6 +92,8 @@ export const businesses: Business[] = [
     location: 'Wellington',
     services: ['Contract Review', 'Business Law', 'Employment Law', 'Legal Consultations'],
     contactEmail: 'enquiries@lawbridge.co.nz',
+    contactPhone: '04 472 9999',
+    website: 'https://lawbridge.co.nz',
   },
   {
     id: 'shutter-stories',
@@ -88,6 +105,9 @@ export const businesses: Business[] = [
     location: 'Auckland',
     services: ['Brand Photography', 'Event Coverage', 'Headshots', 'Product Photography'],
     contactEmail: 'nina@shutterstories.co.nz',
+    contactPhone: '022 456 7890',
+    website: 'https://shutterstories.co.nz',
+    instagram: '@shutterstories.nz',
   },
 ];
 
@@ -102,6 +122,8 @@ export const deals: Deal[] = [
     originalPrice: 120,
     validUntil: '2026-03-31',
     featured: true,
+    code: 'KHAWAT25',
+    redemptionInstructions: 'Mention this code when booking your appointment online or by phone. Show the code at your appointment to receive your discount.',
   },
   {
     id: 'deal-2',
@@ -113,6 +135,8 @@ export const deals: Deal[] = [
     originalPrice: 450,
     validUntil: '2026-04-15',
     featured: true,
+    code: 'NUMERA100',
+    redemptionInstructions: 'Email this code to priya@numera.co.nz when requesting a quote. The discount will be applied to your invoice.',
   },
   {
     id: 'deal-3',
@@ -123,6 +147,8 @@ export const deals: Deal[] = [
     discountValue: 15,
     validUntil: '2026-06-30',
     featured: false,
+    code: 'SAFFRON15',
+    redemptionInstructions: 'Include this code in your catering inquiry email. Minimum order of $500 applies. Discount applied to final invoice.',
   },
   {
     id: 'deal-4',
@@ -134,6 +160,8 @@ export const deals: Deal[] = [
     originalPrice: 1500,
     validUntil: '2026-04-30',
     featured: true,
+    code: 'PIXEL300',
+    redemptionInstructions: 'Mention this code during your initial consultation. The discount will be reflected in your project proposal.',
   },
   {
     id: 'deal-5',
@@ -144,6 +172,8 @@ export const deals: Deal[] = [
     discountValue: 0,
     validUntil: '2026-12-31',
     featured: false,
+    code: 'VITALFREE',
+    redemptionInstructions: 'Show this code at reception on your first visit. Valid for 7 consecutive days of unlimited group classes.',
   },
   {
     id: 'deal-6',
@@ -154,6 +184,8 @@ export const deals: Deal[] = [
     discountValue: 0,
     validUntil: '2026-05-31',
     featured: false,
+    code: 'SERENE30',
+    redemptionInstructions: 'Book online and enter this code at checkout, or mention it when calling to schedule your session.',
   },
   {
     id: 'deal-7',
@@ -165,6 +197,8 @@ export const deals: Deal[] = [
     originalPrice: 250,
     validUntil: '2026-04-30',
     featured: false,
+    code: 'LAWBRIDGE50',
+    redemptionInstructions: 'Include this code when submitting your contract for review via email. Discount applied to your final bill.',
   },
   {
     id: 'deal-8',
@@ -175,6 +209,119 @@ export const deals: Deal[] = [
     discountValue: 20,
     originalPrice: 200,
     validUntil: '2026-03-31',
+    featured: true,
+    code: 'SHUTTER20',
+    redemptionInstructions: 'Mention this code when booking your session. The discount will be applied when you pay for your package.',
+  },
+];
+
+export const events: Event[] = [
+  {
+    id: 'event-1',
+    businessId: 'glow-studio',
+    title: 'Spring Skincare Masterclass',
+    description: 'Learn the secrets to transitioning your skincare routine for spring. Includes live demonstrations, product samples, and personalised skin consultations.',
+    date: '2026-03-15',
+    time: '10:00 AM - 12:30 PM',
+    location: 'Glow Studio, Auckland CBD',
+    image: 'https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=600&h=400&fit=crop',
+    price: 45,
+    isFree: false,
+    capacity: 15,
+    featured: true,
+  },
+  {
+    id: 'event-2',
+    businessId: 'numera-accounting',
+    title: 'Tax Tips for Small Business Owners',
+    description: 'A free webinar covering essential tax strategies for small business owners. Learn how to maximise deductions and stay compliant with IRD requirements.',
+    date: '2026-03-20',
+    time: '6:00 PM - 7:30 PM',
+    location: 'Online via Zoom',
+    isFree: true,
+    capacity: 50,
+    featured: true,
+  },
+  {
+    id: 'event-3',
+    businessId: 'saffron-kitchen',
+    title: 'Middle Eastern Cooking Class',
+    description: 'Join Fatima for an immersive cooking experience. Learn to make traditional mezze, fragrant rice dishes, and sweet treats from family recipes passed down through generations.',
+    date: '2026-03-22',
+    time: '2:00 PM - 5:00 PM',
+    location: 'Saffron Kitchen Studio, Auckland',
+    image: 'https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=600&h=400&fit=crop',
+    price: 95,
+    isFree: false,
+    capacity: 12,
+    featured: true,
+  },
+  {
+    id: 'event-4',
+    businessId: 'pixel-perfect',
+    title: 'Brand Identity Workshop',
+    description: 'A hands-on workshop for entrepreneurs looking to define or refine their brand identity. Walk away with a clear brand strategy and visual direction.',
+    date: '2026-04-05',
+    time: '9:00 AM - 1:00 PM',
+    location: 'The Workshop Space, Christchurch',
+    image: 'https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&h=400&fit=crop',
+    price: 120,
+    isFree: false,
+    capacity: 20,
+    featured: false,
+  },
+  {
+    id: 'event-5',
+    businessId: 'vitality-fitness',
+    title: 'Women\'s Wellness Morning',
+    description: 'Start your weekend with movement, mindfulness, and connection. Includes a yoga flow, strength session, and healthy brunch with fellow Khawat members.',
+    date: '2026-03-29',
+    time: '8:00 AM - 11:00 AM',
+    location: 'Vitality Fitness Studio, Hamilton',
+    image: 'https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600&h=400&fit=crop',
+    price: 35,
+    isFree: false,
+    capacity: 25,
+    featured: true,
+  },
+  {
+    id: 'event-6',
+    businessId: 'serene-wellness',
+    title: 'Meditation & Sound Bath Evening',
+    description: 'Unwind with a guided meditation session followed by a restorative sound bath. Perfect for stress relief and deep relaxation.',
+    date: '2026-04-10',
+    time: '7:00 PM - 8:30 PM',
+    location: 'Serene Wellness Centre, Auckland',
+    image: 'https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=600&h=400&fit=crop',
+    price: 40,
+    isFree: false,
+    capacity: 20,
+    featured: false,
+  },
+  {
+    id: 'event-7',
+    businessId: 'lawbridge',
+    title: 'Legal Essentials for Startups',
+    description: 'An informative session covering contracts, intellectual property, and business structures. Q&A included. Khawat members attend free.',
+    date: '2026-04-15',
+    time: '5:30 PM - 7:00 PM',
+    location: 'LawBridge Office, Wellington',
+    isFree: true,
+    capacity: 30,
+    featured: false,
+  },
+  {
+    id: 'event-8',
+    businessId: 'shutter-stories',
+    title: 'Personal Branding Photo Day',
+    description: 'A mini photo shoot experience designed for entrepreneurs and professionals. Get stunning headshots and lifestyle images for your brand.',
+    date: '2026-04-20',
+    time: '10:00 AM - 4:00 PM',
+    location: 'Studio 54, Auckland',
+    image: 'https://images.unsplash.com/photo-1516321497487-e288fb19713f?w=600&h=400&fit=crop',
+    price: 150,
+    isFree: false,
+    capacity: 8,
     featured: true,
   },
 ];
@@ -194,4 +341,21 @@ export function getFeaturedDeals(): Deal[] {
 
 export function getBusinessForDeal(deal: Deal): Business | undefined {
   return getBusinessById(deal.businessId);
+}
+
+export function getEventsByBusinessId(businessId: string): Event[] {
+  return events.filter((e) => e.businessId === businessId);
+}
+
+export function getFeaturedEvents(): Event[] {
+  return events.filter((e) => e.featured);
+}
+
+export function getBusinessForEvent(event: Event): Business | undefined {
+  return getBusinessById(event.businessId);
+}
+
+export function getUpcomingEvents(): Event[] {
+  const today = new Date().toISOString().split('T')[0];
+  return events.filter((e) => e.date >= today).sort((a, b) => a.date.localeCompare(b.date));
 }

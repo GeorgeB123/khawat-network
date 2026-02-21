@@ -1,14 +1,44 @@
 @import 'tailwindcss';
 
 @theme {
-  --color-primary: #4d65ff;
-  --color-primary-hover: #3d51cc;
+  /* Colors - from Donatia design */
+  --color-text-title: #131313;
+  --color-text-body: #5d5d5d;
+  --color-text-white: #ffffff;
+
   --color-background: #ffffff;
+  --color-bg-soft-purple: #dbd4ff;
+  --color-bg-soft-blue: #c5e4ff;
+  --color-bg-soft-green: #ddf1cd;
+  --color-bg-soft-pink: #ffe3fa;
+  --color-bg-soft-orange: #ffebd6;
+  --color-bg-soft-cyan: #dff3fe;
+  --color-bg-green-accent: #d7ffe2;
+  --color-bg-gray: #ececec;
+
+  --color-accent-pink: #f8b0e2;
+  --color-accent-pink-light: #f5b8e3;
+  --color-accent-orange: #ecbaa6;
+
+  /* Legacy colors for existing components */
+  --color-primary: #131313;
+  --color-primary-hover: #2a2a2a;
   --color-surface: #f8f9fa;
-  --color-text-primary: #1a1a1a;
-  --color-text-secondary: #6b7280;
+  --color-text-primary: #131313;
+  --color-text-secondary: #5d5d5d;
   --color-border: #e5e7eb;
 
+  /* Fonts */
   --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
-  --font-heading: 'Montserrat', ui-sans-serif, system-ui, sans-serif;
+  --font-heading: 'Bricolage Grotesque', ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Hide scrollbar for horizontal scroll containers */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
 }

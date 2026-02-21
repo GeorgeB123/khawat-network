@@ -8,6 +8,9 @@ export interface Business {
   location: string;
   services: string[];
   contactEmail: string;
+  contactPhone?: string;
+  website?: string;
+  instagram?: string;
 }
 
 export type BusinessCategory =
@@ -27,6 +30,8 @@ export interface Deal {
   originalPrice?: number;
   validUntil: string;
   featured: boolean;
+  code: string;
+  redemptionInstructions: string;
 }
 
 export const categoryLabels: Record<BusinessCategory, string> = {
@@ -36,3 +41,18 @@ export const categoryLabels: Record<BusinessCategory, string> = {
   'creative-services': 'Creative Services',
   'health-fitness': 'Health & Fitness',
 };
+
+export interface Event {
+  id: string;
+  businessId: string;
+  title: string;
+  description: string;
+  date: string;
+  time: string;
+  location: string;
+  image?: string;
+  price?: number;
+  isFree: boolean;
+  capacity?: number;
+  featured: boolean;
+}

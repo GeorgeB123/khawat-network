@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Inter, Montserrat } from 'next/font/google';
+import { Inter, Bricolage_Grotesque } from 'next/font/google';
 import { Header, Footer } from '@/components/layout';
 import './globals.css';
 
@@ -8,8 +8,8 @@ const inter = Inter({
   subsets: ['latin'],
 });
 
-const montserrat = Montserrat({
-  variable: '--font-montserrat',
+const bricolage = Bricolage_Grotesque({
+  variable: '--font-bricolage',
   subsets: ['latin'],
 });
 
@@ -27,7 +27,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${inter.variable} ${montserrat.variable} font-sans antialiased bg-background text-text-primary min-h-screen flex flex-col`}
+        className={`${inter.variable} ${bricolage.variable} font-sans antialiased bg-background text-text-primary min-h-screen flex flex-col`}
       >
         <Header />
         <main className="flex-1">{children}</main>
